@@ -21,7 +21,7 @@ pylint-django>=2.5.3
 black>=23.3.0
 
 # Helpers
-pyprof2calltree>=1.4,<1.5
+pyprof2calltree>=1.4.5,<1.5
 ipdb>=0.13,<0.14
 ipython>=7.12,<9
 
